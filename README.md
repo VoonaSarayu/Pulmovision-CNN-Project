@@ -76,4 +76,3 @@ npm.cmd install
 npm.cmd run dev -- --host 127.0.0.1 --port 5173
 ```
 
-Open **http://127.0.0.1:5173** in your browser. The Vite dev server proxies `/api`, `/predict`, `/health`, and `/results` directly to `http://127.0.0.1:8001`.
