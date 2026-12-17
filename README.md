@@ -4,8 +4,6 @@
 
 PulmoVision AI is an end-to-end academic deep learning research application built around a custom 4-block PyTorch Convolutional Neural Network (`PulmoVisionCNN`) trained **from scratch** (no pretrained backbone) for **5-class** chest X-ray classification (`Normal`, `Bacterial Pneumonia`, `Viral Pneumonia`, `COVID-19`, `Tuberculosis`) with **Grad-CAM** visual explainability.
 
-> **Disclaimer:** Experimental academic AI research prototype only. Predictions are not medical advice and are not intended for clinical diagnosis.
-
 ---
 
 ## Project Structure
